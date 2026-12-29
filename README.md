@@ -1,6 +1,6 @@
 # Canon LBP2900 Windows 打印桥接
 
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 让 **没有 macOS 驱动的老款 Canon LBP2900** 也能从 Mac 正常打印：
 Mac 直接把 PDF 发给一台插着 USB 打印机的 Windows 电脑，由 Windows 上已装好的佳能官方驱动完成渲染和出纸。
@@ -46,7 +46,7 @@ Mac (macOS / CUPS)                              Windows (打印机所在的电�
 │   └── setup-mac-queue.sh             # 创建/更新队列并设为默认
 ├── scripts/build_release_zip.py       # 打 Release 用的完整 zip（含 SumatraPDF）
 ├── THIRD-PARTY-NOTICES.md             # 第三方组件声明
-└── LICENSE                            # MITNC-1.0（MIT + NO CLAUDE License）
+└── LICENSE                            # MIT License
 ```
 
 ## 前置条件
@@ -171,6 +171,5 @@ Quick start: run `INSTALL.cmd` on Windows (with `SumatraPDF-3.6.1-64.exe` beside
 
 ## 协议
 
-- 本项目代码采用 **[MITNC-1.0（MIT + NO CLAUDE License）](LICENSE)**：对除 Anthropic, PBC 及其关联方之外的所有人，按 MIT 条款授予使用、修改、分发、商用的权利；对 Anthropic 及其关联方、代表其行事的员工/承包商、其爬虫与模型训练/评测流水线不授予任何权利。衍生作品须保留同一排除条款。
-- 这是 **source-available** 许可，不是 OSI 定义的开源许可（OSI 不允许针对特定主体的歧视条款）。
+- 本项目代码采用 **[MIT License](LICENSE)**：可自由使用、修改、分发和商用，只需在副本或衍生作品中保留版权声明与许可声明。MIT 是 OSI 认可的开源许可，无任何主体限制。
 - `SumatraPDF-3.6.1-64.exe` 是第三方软件（GPLv3），不纳入本仓库，仅在 Release 的 zip 中原样附带，详见 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)。
