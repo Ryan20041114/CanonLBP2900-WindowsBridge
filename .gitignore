@@ -1,0 +1,7 @@
+# 第三方二进制（SumatraPDF 绿色版）不提交进仓库，只在 Release 附件 / 本地打包时使用
+SumatraPDF-*.exe
+release/
+*.zip
+.DS_Store
+Thumbs.db
+__pycache__/
